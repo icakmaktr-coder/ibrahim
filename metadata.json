@@ -1,0 +1,6 @@
+{
+  "name": "ŞakirCraft: Açık Dünya",
+  "description": "Kral Şakir ekibiyle 3D açık dünyada inşa et, hayatta kal, arkadaşlarınla görevleri tamamla ve ödülleri topla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

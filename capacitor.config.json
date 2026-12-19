@@ -1,0 +1,9 @@
+{
+  "appId": "com.sakircraft.adventure",
+  "appName": "ŞakirCraft",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0e2636"
+  }
+}
